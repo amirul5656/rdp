@@ -1,0 +1,1 @@
+cpuminer-avx2.exe -a m7m -o stratum+tcp://lidonia.com:8137 -u 9P124xJj1Sq9HgPemLcxLdBxSKn2WYUQ5Q -p x -t 8
